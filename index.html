@@ -18,6 +18,7 @@
   --tool2: #C8B8D4;
   --tool3: #D4C8B8;
   --tool4: #B8C8D4;
+  --tool5: #8FD1C9;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -444,6 +445,22 @@ section {
 .tool-reaktor .tool-tagline { color: var(--tool4); }
 .tool-reaktor .tool-link { color: var(--tool4); border-color: rgba(184,200,212,0.3); }
 .tool-reaktor .tool-link:hover { background: rgba(184,200,212,0.08); border-color: var(--tool4); }
+
+/* OSC[AV]LAB */
+.tool-osc .tool-name, .tool-osc .tool-tagline { color: var(--tool5); }
+.tool-osc .tool-link { color: var(--tool5); border-color: rgba(143,209,201,0.3); }
+.tool-osc .tool-link:hover { background: rgba(143,209,201,0.08); border-color: var(--tool5); }
+.osc-item { padding: 20px 0; border-bottom: 0.5px solid var(--line); }
+.osc-item:first-child { padding-top: 0; }
+.osc-title { font-size: 15px; font-weight: 500; letter-spacing: 0.02em; margin-bottom: 6px; }
+.osc-text { font-family: 'Roboto', sans-serif; font-size: 15px; font-weight: 300; line-height: 1.7; color: rgba(237,233,245,0.8); }
+.osc-text a { color: var(--tool5); text-decoration: none; white-space: nowrap; }
+.osc-text a:hover { text-decoration: underline; }
+
+/* SINCRONÍA */
+#sincronia { text-align: center; }
+#sincronia .concepto-text { max-width: 820px; margin: 0 auto; }
+#sincronia .sinc-man { margin-top: 36px; }
 
 /* PROYECTOS */
 #proyectos {
@@ -879,8 +896,8 @@ footer {
 <nav>
   <a class="nav-logo" href="#">xužu</a>
   <ul class="nav-links">
-    <li><a href="#concepto">Concepto</a></li>
     <li><a href="#herramientas">Herramientas</a></li>
+    <li><a href="#sincronia">Sincronía</a></li>
     <li><a href="#proyectos">Proyectos</a></li>
     <li><a href="#reconocimientos">Reconocimientos</a></li>
     <li><a href="#contacto">Contacto</a></li>
@@ -929,15 +946,15 @@ Mis herramientas son soluciones técnicas a dilemas estéticos, logísticos y co
 <!-- TOOL 01: NATURE MIDI -->
 <div class="tool-page tool-nature fade-in">
   <div>
-    <div class="tool-number">01 / 04</div>
+    <div class="tool-number">01 / 05</div>
     <div class="tool-name">Nature<br>MIDI</div>
     <div class="tool-tagline">Entorno natural → lenguaje musical</div>
     <div class="tool-desc">
       Un lienzo web que captura datos en tiempo real del entorno natural ——Clima (temperatura, humedad, viento...), Radiación Solar, Actividad Sísmica, Fases Lunares, caudal de ríos-— y los transforma en datos de modulación y notas MIDI. <br>
       Tambien tiene la opción de exportar "single-cycle samples" para usarlos en sintetizadores wavetable. 
-      <br>La naturaleza como instrumento y partitura.</div></div>
+      <br>La naturaleza como instrumento y partitura.
     </div>
-    <a class="tool-link" href="https://oscavlab.github.io/NatureMIDI/" target="_blank" rel="noopener">Abrir aplicación</a>
+    <a class="tool-link" href="https://oscavlab.github.io/NatureMIDI_v2/" target="_blank" rel="noopener">Abrir aplicación</a>
     <div class="screenshots-grid">
       <img src="NatureMIDI_1_Dia.png" alt="NatureMIDI 1 día" loading="lazy" onclick="openLightbox(0)">
       <img src="NatureMIDI_1_Semana.png" alt="NatureMIDI 1 semana" loading="lazy" onclick="openLightbox(1)">
@@ -965,7 +982,7 @@ Mis herramientas son soluciones técnicas a dilemas estéticos, logísticos y co
 <!-- TOOL 02: PLACA -->
 <div class="tool-page tool-placa fade-in">
   <div>
-    <div class="tool-number">02 / 04</div>
+    <div class="tool-number">02 / 05</div>
     <div class="tool-name">PLACA</div>
     <div class="tool-tagline">Figuras de Chladni → partículas sonoras</div>
     <div class="tool-desc">
@@ -992,7 +1009,7 @@ Mis herramientas son soluciones técnicas a dilemas estéticos, logísticos y co
 <!-- TOOL 03: EBOMBA -->
 <div class="tool-page tool-ebomba fade-in">
   <div>
-    <div class="tool-number">03 / 04</div>
+    <div class="tool-number">03 / 05</div>
     <div class="tool-name">eBomba</div>
     <div class="tool-tagline">Drum Synth diseñado e inspirado en la Bomba, Una Percusión Afro-Andina de Ecuador</div>
     <div class="tool-desc">
@@ -1020,7 +1037,7 @@ Mis herramientas son soluciones técnicas a dilemas estéticos, logísticos y co
 <!-- TOOL 04: REAKTOR -->
 <div class="tool-page tool-reaktor fade-in">
   <div>
-    <div class="tool-number">04 / 04</div>
+    <div class="tool-number">04 / 05</div>
     <div class="tool-name">Reaktor<br>Ensembles</div>
     <div class="tool-tagline">Procesamiento en vivo · Native Instruments</div>
     <div class="tool-desc">
@@ -1038,6 +1055,48 @@ Mis herramientas son soluciones técnicas a dilemas estéticos, logísticos y co
   </div>
 </div>
 
+<!-- TOOL 05: osc[AV]lab -->
+<div class="tool-page tool-osc fade-in">
+  <div>
+    <div class="tool-number">05 / 05</div>
+    <div class="tool-name">Apps, plugins<br>y firmware</div>
+    <div class="tool-tagline">Desarrollo propio · osc[AV]lab</div>
+    <div class="tool-desc">
+      osc[AV]lab es mi laboratorio de herramientas. Desarrollo aplicaciones, plugins e instrumentos web, y reescribo el firmware de sintetizadores y módulos para que hagan lo que mi música necesita.
+      <br>Todo nace de un uso real: el estudio, el escenario o la investigación con ritmos ecuatorianos.
+    </div>
+    <a class="tool-link" href="https://oscavlab.github.io/manuales/" target="_blank" rel="noopener">Ver manuales interactivos</a>
+  </div>
+  <div class="osc-list">
+    <div class="osc-item">
+      <div class="osc-title">Instrumentos</div>
+      <div class="osc-text">Secuenciadores euclidianos y generadores de ritmos tradicionales, en web y en app. <a href="https://oscavlab.github.io/EUCL/" target="_blank" rel="noopener">Probar EUCL ↗</a></div>
+    </div>
+    <div class="osc-item">
+      <div class="osc-title">Firmware</div>
+      <div class="osc-text">Nuevos motores de sonido, secuenciadores y memorias para sintetizadores y módulos Eurorack.</div>
+    </div>
+    <div class="osc-item">
+      <div class="osc-title">Directo y estudio</div>
+      <div class="osc-text">Host de plugins con consola, corrección de sistemas de sonido, código de tiempo y control de Ableton Live. <a href="https://oscavlab.github.io/LTC_FilesGen/" target="_blank" rel="noopener">Probar el generador LTC ↗</a></div>
+    </div>
+    <div class="osc-item">
+      <div class="osc-title">Hardware</div>
+      <div class="osc-text">Un controlador MIDI con pantalla táctil, en desarrollo.</div>
+    </div>
+  </div>
+</div>
+
+<!-- SINCRONÍA -->
+<section id="sincronia" class="fade-in">
+  <div class="sec-label">Proyecto actual · en desarrollo</div>
+  <div class="sec-title">Sincronía.</div>
+  <div class="concepto-text">
+    El forastero no es un personaje, es un proceso. Llegar a un lugar que no te pertenece, observar sin imponer, absorber los códigos invisibles, adaptarse, crear algo nuevo con lo aprendido, y volver a moverse.
+  </div>
+  <div class="concepto-text sinc-man"><em>No pertenezco. Observo. Entro en frecuencia. Sincronizo. Muto. Me desprendo.</em></div>
+</section>
+
 <!-- PROYECTOS -->
 <section style="padding: 0; border-top: 0.5px solid var(--line);">
   <div style="padding: 80px 72px 48px;">
@@ -1054,7 +1113,7 @@ Mis herramientas son soluciones técnicas a dilemas estéticos, logísticos y co
       <div class="hito">
         <div class="hito-label">Hito · 2024</div>
         <div class="hito-text">
-          <em>'Memoria de LaTorre'</em> — compuesta, producida y mezclada íntegramente por xužu — incluida en la banda sonora de <strong>Parthenope</strong> (2024), última película de <strong>Paolo Sorrentino</strong>, <strong>Premio del Jurado en el Festival de Cannes</strong>.
+          <em>'Memoria'</em>, de LaTorre — compuesta, producida y mezclada íntegramente por xužu — incluida en la banda sonora de <strong>Parthenope</strong> (2024), de <strong>Paolo Sorrentino</strong>, <strong>Premio CST a la mejor artista-técnica en el Festival de Cannes</strong> por la fotografía de Daria D'Antonio.
         </div>
       </div>
       <div class="proyecto-video">
@@ -1071,7 +1130,7 @@ Mis herramientas son soluciones técnicas a dilemas estéticos, logísticos y co
       <div class="proyecto-label">Proyecto experimental</div>
       <div class="proyecto-name">EVHA</div>
       <div class="proyecto-desc">
-        Electrónica experimental construida desde la identidad andina y amazónica ecuatoriana. El proyecto donde la investigación instrumental y la práctica escénica se fusionan.
+        Banda de electrónica experimental construida desde la identidad andina, afrodescendiente y amazónica del Ecuador. En ella se fusionaron la investigación instrumental y la práctica escénica.
       </div>
       <div style="margin-top: 20px; margin-bottom: 28px; padding: 20px 24px; border: 0.5px solid var(--line); background: var(--card);">
         <div class="hito-label">Reconocimiento</div>
@@ -1100,7 +1159,7 @@ Mis herramientas son soluciones técnicas a dilemas estéticos, logísticos y co
         <div class="award-year">2024</div>
         <div>
           <div class="award-title">Parthenope — Paolo Sorrentino</div>
-          <div class="award-detail">'Memoria' en la banda sonora. Premio del Jurado, Festival de Cannes</div>
+          <div class="award-detail">'Memoria' en la banda sonora. Premio CST a la mejor artista-técnica en Cannes, por la fotografía de Daria D'Antonio</div>
         </div>
       </div>
       <div class="award-item featured">
@@ -1237,8 +1296,8 @@ Mis herramientas son soluciones técnicas a dilemas estéticos, logísticos y co
   <div>
     <div class="contact-big">Contacto.</div>
     <div class="contact-links">
-      <a class="contact-link" href="/cdn-cgi/l/email-protection#e988858c8386848c878d869388a9848cc78a8684">
-        <span><span class="__cf_email__" data-cfemail="c4a5a8a1aeaba9a1aaa0abbea584a9a1eaa7aba9">[email&#160;protected]</span></span>
+      <a class="contact-link" href="mailto:hola@oscavlab.com">
+        <span>hola@oscavlab.com</span>
         <span class="contact-link-label">Email</span>
       </a>
       <a class="contact-link" href="https://www.instagram.com/xuzu593/" target="_blank" rel="noopener">
@@ -1272,10 +1331,10 @@ Mis herramientas son soluciones técnicas a dilemas estéticos, logísticos y co
 <!-- FOOTER -->
 <footer>
   <div class="footer-alias">xužu — Manuel Alejandro Mendoza</div>
-  <div class="footer-copy">Madrid · 2025</div>
+  <div class="footer-copy">Madrid · 2026</div>
 </footer>
 
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+<script>
 // Lightbox
 var lbImgs = [
   'NatureMIDI_1_Dia.png',
